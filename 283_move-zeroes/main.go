@@ -4,7 +4,7 @@ import (
 	"fmt"
 )
 
-var nums = []int{0, 1, 0, 3, 12}
+var nums = []int{0, 1, 1}
 
 func main() {
 	MoveZeroes(nums)

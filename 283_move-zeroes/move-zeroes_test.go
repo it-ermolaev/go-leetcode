@@ -17,14 +17,24 @@ func TestMoveZeros(t *testing.T) {
 			expected: []int{1, 3, 12, 0, 0},
 		},
 		{
-			name:     "[0]",
-			input:    []int{0},
-			expected: []int{0},
-		},
-		{
 			name:     "[3,2,5]",
 			input:    []int{3, 2, 5},
 			expected: []int{3, 2, 5},
+		},
+		{
+			name:     "[0,1]",
+			input:    []int{0, 1},
+			expected: []int{1, 0},
+		},
+		{
+			name:     "[1,0]",
+			input:    []int{1, 0},
+			expected: []int{1, 0},
+		},
+		{
+			name:     "[0]",
+			input:    []int{0},
+			expected: []int{0},
 		},
 		{
 			name:     "[]",
